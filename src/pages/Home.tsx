@@ -46,7 +46,7 @@ const Home = () => {
   ];
 
   const features = [
-    {
+    { 
       title: t('services.items.corporate.title'),
       description: t('services.items.corporate.description'),
       link: '/lineas-negocio',
@@ -204,11 +204,11 @@ const Home = () => {
                 style={{ animationDelay: `${0.2 + index * 0.1}s` }}
               >
                 <div className="relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
-                  <div className="relative h-56 overflow-hidden">
+                  <div className="relative h-56 overflow-hidden" style={{height: '40%'}}>
                     <img
                       src={feature.image}
                       alt={feature.title}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                      className="w-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-suplai-black/80 via-suplai-black/40 to-transparent" />
                   </div>

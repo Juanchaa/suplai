@@ -3,8 +3,9 @@ import { Shirt, Wrench, HardHat, Footprints, Tag, Target, Package, Zap, DollarSi
 import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import LineasNegocio from '../sections/LineasNegocio';
 
-const LineasNegocio = () => {
+const Solutions = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
   const { t } = useTranslation();
 
@@ -130,7 +131,8 @@ const LineasNegocio = () => {
           </div>
         </div>
       </section>
-
+      { /* business line */}
+      <LineasNegocio/>
       {/* Advantages */}
       <section className="py-24 bg-gray-50">
         <div className="w-full px-4 sm:px-6 lg:px-12 xl:px-20">
@@ -196,4 +198,4 @@ const LineasNegocio = () => {
   );
 };
 
-export default LineasNegocio;
+export default Solutions;

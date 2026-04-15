@@ -50,7 +50,7 @@ const Sectores = () => {
       icon: HardHat,
       title: t('sectors.items.construction.title'),
       description: t('sectors.items.construction.description'),
-      image: '/images/CHAQUETA 1 FRENTE Y ESPALDA.png',
+      image: '/images/CHAQUETA 2 FRENTE Y ESPALDA.png',
     },
     {
       icon: UtensilsCrossed,
@@ -98,7 +98,7 @@ const Sectores = () => {
                 <img
                   src={sector.image}
                   alt={sector.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  className="object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">

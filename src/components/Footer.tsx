@@ -75,15 +75,15 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-white/70">
                 <Phone className="w-5 h-5 text-suplai-orange" />
-                <span>+57 (1) 123 4567</span>
+                <span>+57 315 113 4555</span>
               </div>
               <div className="flex items-center gap-3 text-white/70">
                 <Mail className="w-5 h-5 text-suplai-orange" />
-                <span>info@suplai.com</span>
+                <span>contacto@suplai.com.co</span>
               </div>
               <div className="flex items-center gap-3 text-white/70">
                 <MapPin className="w-5 h-5 text-suplai-orange" />
-                <span>Bogotá, Colombia</span>
+                <span>Cra. 127 # 22 B - 28 Bod. 18</span>
               </div>
             </div>
           </div>
